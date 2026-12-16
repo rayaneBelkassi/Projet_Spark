@@ -1,6 +1,0 @@
-Data/
-.venv/
-__pycache__/
-*.parquet
-output/
-models/
